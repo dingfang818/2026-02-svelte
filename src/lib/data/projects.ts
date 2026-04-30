@@ -1,0 +1,51 @@
+export const projects = [
+  {
+    id: "flatfade",
+    title: "FlatFade",
+    year: 2026,
+    image: "https://www.figma.com/api/mcp/asset/b863c5c9-6966-472b-8ef4-ce144ee3a9f0",
+    href: "/projects/flatfade",
+  },
+  {
+    id: "unmasqued",
+    title: "Unmasqued",
+    year: 2026,
+    image: "https://www.figma.com/api/mcp/asset/22824cd9-1840-421c-81c7-c8c9dcd00aea",
+    href: "/projects/unmasqued",
+  },
+  {
+    id: "meteo",
+    title: "Meteo di Plastica",
+    year: 2026,
+    image: "https://www.figma.com/api/mcp/asset/fedaaa8e-c66c-481f-8943-e2ee43de7cbf",
+    href: "/projects/meteo",
+  },
+  {
+    id: "plastify",
+    title: "Plastify",
+    year: 2026,
+    image: "https://www.figma.com/api/mcp/asset/546ebb2d-25da-4963-9139-483e62cc286e",
+    href: "/projects/plastify",
+  },
+  {
+    id: "substrata",
+    title: "Substrata",
+    year: 2026,
+    image: "https://www.figma.com/api/mcp/asset/824752b2-ef79-4117-baf7-6ccef3735109",
+    href: "/projects/substrata",
+  },
+  {
+    id: "uzay",
+    title: "Uzay",
+    year: 2026,
+    image: "https://www.figma.com/api/mcp/asset/ba502109-5287-4ec7-9cc0-c51766bcf020",
+    href: "/projects/uzay",
+  },
+  {
+    id: "rcrd_me",
+    title: "RCRD_ME",
+    year: 2026,
+    image: "https://www.figma.com/api/mcp/asset/23cd1a5f-1053-4df7-97d3-23af475de388",
+    href: "/projects/rcrd_me",
+  },
+];

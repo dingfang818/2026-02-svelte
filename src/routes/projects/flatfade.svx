@@ -1,0 +1,11 @@
+---
+title: FlatFade
+year: 2026
+image: https://www.figma.com/api/mcp/asset/b863c5c9-6966-472b-8ef4-ce144ee3a9f0
+---
+
+<script>
+  // Project page for FlatFade
+</script>
+
+FlatFade project page

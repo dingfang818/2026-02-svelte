@@ -1,0 +1,41 @@
+:root {
+  color-scheme: light dark;
+}
+
+/* Light Mode */
+:root,
+[data-theme="light"] {
+  /* Background */
+  --color-background-primary: #ffffff;
+
+  /* Content */
+  --color-content-primary: #0a0a0a;
+  --color-content-secondary: #5a5f66;
+
+  /* Filters */
+  --color-filters-selected: #d33e43;
+  --color-filters-text-selected: #fafafa;
+  --color-filters-text-default: #0a0a0a;
+}
+
+/* Dark Mode */
+[data-theme="dark"] {
+  /* Background */
+  --color-background-primary: #0a0a0a;
+
+  /* Content */
+  --color-content-primary: #fafafa;
+  --color-content-secondary: #9499a0;
+
+  /* Filters */
+  --color-filters-selected: #d33e43;
+  --color-filters-text-selected: #fafafa;
+  --color-filters-text-default: #fafafa;
+}
+
+/* Respect system preference */
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+  }
+}
