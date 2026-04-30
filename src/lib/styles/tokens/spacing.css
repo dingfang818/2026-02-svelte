@@ -1,0 +1,19 @@
+:root {
+  /* XL */
+  --spacing-xl: 80px;
+
+  /* LG */
+  --spacing-lg: 40px;
+
+  /* MD */
+  --spacing-md: 32px;
+
+  /* SM */
+  --spacing-sm: 24px;
+
+  /* XS */
+  --spacing-xs: 16px;
+
+  /* XXS */
+  --spacing-xxs: 8px;
+}
